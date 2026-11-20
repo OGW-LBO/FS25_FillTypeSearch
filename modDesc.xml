@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="116" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
+    <author>OGW</author>
+    <version>1.3.0.0</version>
+
+    <title>
+        <en>Fill Type Search</en>
+        <de>Fülltyp-Suche</de>
+        <fr>Recherche De Contenu</fr>
+    </title>
+
+    <description>
+        <en><![CDATA[Silos, selling points and buying stations line up every fill type side by side. On a map with lots of crops you click through that row forever with the little arrows, and the order is not alphabetical either.
+
+This mod replaces that row with a window that has a search field. Drive up as usual and start filling: type "k" and only the fill types with K are left, type "a" after it and lime is the only one standing. Enter loads the top entry, a click on a line loads that one. An empty field shows everything, sorted by name.
+
+Umlauts are taken care of: write them out or leave the dots off, a crop like "Dünger" is found either way. Several words work too, in any order. The last term stays in the field, so the next tank of fertiliser is two keystrokes away.
+
+Not every station asks the same way. Pallet shops on a map, buying points from other mods, whatever is built in somewhere - they bring their own window with their own row. The mod recognises such a row by its names, so it does not matter which map or which mod put it there: the search field lays itself over that window, and after picking you set amount and the rest in it as usual.
+
+By default the window appears from five fill types upwards; below that the game's own selection is enough. That threshold sits in modSettings/FS25_FillTypeSearch/config.xml.
+
+Works at every station that asks for a fill type, including those from map and production mods, and in multiplayer on dedicated servers - the search runs on your own screen only.
+
+Script mod, so PC and Mac only.
+
+Changelog
+
+1.3.0.0
+- The search now recognises a selection row by the names in it, so it also works at windows that maps and other mods bring along.
+
+1.2.0.0
+- Pallet shops added.
+
+1.1.0.0
+- Own window with a search field instead of a dialog beforehand: the list gets shorter with every letter.
+
+1.0.0.0
+- First release.]]></en>
+        <de><![CDATA[Silos, Verkaufs- und Kaufstationen reihen alle Fülltypen nebeneinander auf. Auf einer Karte mit vielen Früchten klickt man sich mit den kleinen Pfeilen endlos durch diese Reihe, und alphabetisch sortiert ist sie meist auch nicht.
+
+Diese Mod ersetzt die Reihe durch ein Fenster mit Suchfeld. Wie gewohnt hinfahren und das Befüllen starten: ein "k" eingetippt, schon stehen nur noch die Fülltypen mit K da, nach dem "a" bleibt Kalk übrig. Enter lädt den obersten Eintrag, ein Klick auf eine Zeile lädt diese. Ein leeres Feld zeigt alles, nach Namen sortiert.
+
+Umlaute sind egal: Man kann sie ausschreiben oder einfach die Punkte weglassen, "Dünger" wird so oder so gefunden. Mehrere Wörter gehen auch, in beliebiger Reihenfolge. Der letzte Begriff bleibt im Feld stehen, die nächste Fuhre Dünger ist also zwei Tastendrücke entfernt.
+
+Nicht jede Station fragt auf dieselbe Weise. Palettenshops auf der Karte, Kaufstationen aus anderen Mods, was irgendwo verbaut ist - sie alle bringen ihr eigenes Fenster mit eigener Reihe mit. Die Mod erkennt so eine Reihe an den Namen darin, und zwar unabhängig davon, welche Karte oder welcher Mod sie hingestellt hat: Das Suchfeld legt sich über dieses Fenster, und nach der Wahl stellt man darin wie gewohnt Anzahl und alles Weitere ein.
+
+Das Fenster erscheint standardmäßig ab fünf Fülltypen, darunter reicht die Auswahl des Spiels. Diese Grenze steht in modSettings/FS25_FillTypeSearch/config.xml.
+
+Das gilt an jeder Station, die nach einem Fülltyp fragt, auch an denen aus Karten- und Produktions-Mods, und im Mehrspieler auf Dedicated Servern - gesucht wird nur am eigenen Bildschirm.
+
+Skript-Mod, läuft daher nur auf PC und Mac.
+
+Changelog
+
+1.3.0.0
+- Die Suche erkennt eine Auswahlreihe an den Namen darin und greift damit auch an Fenstern, die Karten und andere Mods mitbringen.
+
+1.2.0.0
+- Palettenshops kommen dazu.
+
+1.1.0.0
+- Eigenes Fenster mit Suchfeld statt der Eingabe vorweg: Die Liste wird mit jedem Buchstaben kürzer.
+
+1.0.0.0
+- Erste Fassung.]]></de>
+        <fr><![CDATA[Les silos, les points de vente et les stations d'achat alignent tous les types de contenu côte à côte. Sur une carte riche en cultures, on clique longtemps dans cette rangée avec les petites flèches, et l'ordre n'est généralement pas alphabétique.
+
+Ce mod remplace la rangée par une fenêtre avec un champ de recherche. Approchez comme d'habitude et lancez le remplissage : tapez "c" et il ne reste que les contenus commençant par C, ajoutez "h" et la chaux reste seule. Entrée charge la première ligne, un clic sur une ligne charge celle-ci. Un champ vide affiche tout, trié par nom.
+
+Les accents et les trémas importent peu : on peut les écrire ou les omettre, un contenu comme "Dünger" est trouvé dans tous les cas. Plusieurs mots fonctionnent aussi, dans n'importe quel ordre. Le dernier terme reste dans le champ, la prochaine charge d'engrais est donc à deux touches.
+
+Toutes les stations ne demandent pas de la même manière. Les magasins de palettes d'une carte, les points d'achat d'autres mods, tout ce qui est intégré quelque part apporte sa propre fenêtre avec sa propre rangée. Le mod reconnaît une telle rangée aux noms qu'elle contient, quelle que soit la carte ou le mod qui l'a posée : le champ de recherche se pose sur cette fenêtre, et après le choix on y règle la quantité et le reste comme d'habitude.
+
+La fenêtre apparaît par défaut à partir de cinq types de contenu, en dessous la sélection du jeu suffit. Cette limite se trouve dans modSettings/FS25_FillTypeSearch/config.xml.
+
+Cela vaut pour chaque station qui demande un type de contenu, y compris celles des mods de carte et de production, et en multijoueur sur serveur dédié - la recherche se fait uniquement sur votre écran.
+
+Mod de script, donc PC et Mac uniquement.
+
+Changelog
+
+1.3.0.0
+- La recherche reconnaît une rangée de sélection aux noms qu'elle contient et fonctionne donc aussi dans les fenêtres apportées par les cartes et d'autres mods.
+
+1.2.0.0
+- Les magasins de palettes s'ajoutent.
+
+1.1.0.0
+- Fenêtre propre avec champ de recherche au lieu d'une saisie préalable : la liste se réduit à chaque lettre.
+
+1.0.0.0
+- Première version.]]></fr>
+    </description>
+
+    <iconFilename>icon_FillTypeSearch.dds</iconFilename>
+    <multiplayer supported="true"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="FillTypeSearchDialog.lua"/>
+        <sourceFile filename="FillTypeSearch.lua"/>
+    </extraSourceFiles>
+
+    <l10n>
+        <text name="FTS_title">
+            <en>Search</en>
+            <de>Suchen</de>
+            <fr>Rechercher</fr>
+        </text>
+        <text name="FTS_btnLoad">
+            <en>Load</en>
+            <de>Laden</de>
+            <fr>Charger</fr>
+        </text>
+        <text name="FTS_hintAll">
+            <en>%d fill types - type a name to search</en>
+            <de>%d Fülltypen - Name eintippen zum Suchen</de>
+            <fr>%d contenus - saisissez un nom pour rechercher</fr>
+        </text>
+        <text name="FTS_hintSome">
+            <en>%d of %d fill types</en>
+            <de>%d von %d Fülltypen</de>
+            <fr>%d sur %d contenus</fr>
+        </text>
+        <text name="FTS_hintNone">
+            <en>No match - clearing the field shows everything again</en>
+            <de>Kein Treffer - ein leeres Feld zeigt wieder alles</de>
+            <fr>Aucun résultat - un champ vide réaffiche tout</fr>
+        </text>
+        <text name="FTS_help_category">
+            <en>Fill Type Search</en>
+            <de>Fülltyp-Suche</de>
+            <fr>Recherche De Contenu</fr>
+        </text>
+        <text name="FTS_help_pageTitle">
+            <en>Finding a fill type</en>
+            <de>Fülltyp finden</de>
+            <fr>Trouver un contenu</fr>
+        </text>
+        <text name="FTS_help_intro">
+            <en>Every station that asks which fill type to load opens a window with a search field. The list below the field gets shorter with every letter you type. Where a station brings its own window, the search lies over it: after picking, you set the amount and the rest in that window as usual.</en>
+            <de>Jede Station, die nach dem Fülltyp fragt, öffnet ein Fenster mit Suchfeld. Die Liste darunter wird mit jedem getippten Buchstaben kürzer. Bringt eine Station ihr eigenes Fenster mit, legt sich die Suche darüber; nach der Wahl stellt man darin wie gewohnt Anzahl und alles Weitere ein.</de>
+            <fr>Chaque station qui demande le contenu à charger ouvre une fenêtre avec un champ de recherche. La liste en dessous se réduit à chaque lettre saisie. Lorsqu'une station apporte sa propre fenêtre, la recherche se pose dessus ; après le choix, on y règle la quantité et le reste comme d'habitude.</fr>
+        </text>
+        <text name="FTS_help_searchTitle">
+            <en>Searching and loading</en>
+            <de>Suchen und laden</de>
+            <fr>Rechercher et charger</fr>
+        </text>
+        <text name="FTS_help_search">
+            <en>Names starting with the term come first, then the ones containing it. Enter loads the top line, a click loads the line you clicked. Part of the name is enough and umlauts do not matter. An empty field shows everything. Escape leaves the search field, after that the arrow keys move the selection.</en>
+            <de>Namen, die mit dem Begriff anfangen, stehen oben, danach die, die ihn enthalten. Enter lädt die oberste Zeile, ein Klick die angeklickte. Ein Teil des Namens genügt, Umlaute spielen keine Rolle. Ein leeres Feld zeigt alles. Mit Escape verlässt man das Suchfeld, danach bewegen die Pfeiltasten die Markierung.</de>
+            <fr>Les noms commençant par le terme viennent en premier, puis ceux qui le contiennent. Entrée charge la première ligne, un clic charge la ligne choisie. Une partie du nom suffit et les accents n'ont pas d'importance. Un champ vide affiche tout. Échap quitte le champ de recherche, les flèches déplacent ensuite la sélection.</fr>
+        </text>
+        <text name="FTS_help_settingsTitle">
+            <en>Settings</en>
+            <de>Einstellungen</de>
+            <fr>Réglages</fr>
+        </text>
+        <text name="FTS_help_settings">
+            <en>The file modSettings/FS25_FillTypeSearch/config.xml holds the number of fill types from which the search window appears, five by default. Below that the game's own selection opens.</en>
+            <de>In der Datei modSettings/FS25_FillTypeSearch/config.xml steht die Anzahl der Fülltypen, ab der das Suchfenster erscheint, standardmäßig fünf. Darunter öffnet die Auswahl des Spiels.</de>
+            <fr>Le fichier modSettings/FS25_FillTypeSearch/config.xml contient le nombre de contenus à partir duquel la fenêtre de recherche apparaît, cinq par défaut. En dessous, la sélection du jeu s'ouvre.</fr>
+        </text>
+    </l10n>
+
+    <helpLines>
+        <category title="$l10n_FTS_help_category">
+            <page id="fuelltypSucheHelp" title="$l10n_FTS_help_pageTitle" iconSliceId="firstSteps_startingEquipment">
+                <paragraph>
+                    <text text="$l10n_FTS_help_intro"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_FTS_help_searchTitle"/>
+                    <text text="$l10n_FTS_help_search"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_FTS_help_settingsTitle"/>
+                    <text text="$l10n_FTS_help_settings"/>
+                </paragraph>
+            </page>
+        </category>
+    </helpLines>
+</modDesc>

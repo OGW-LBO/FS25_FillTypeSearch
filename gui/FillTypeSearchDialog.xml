@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!--
+    Auswahlfenster mit Suchfeld. Ersetzt an Ladestationen die Pfeil-Reihe des
+    Spiels: oben wird getippt, darunter steht die Trefferliste und schrumpft
+    mit jedem Buchstaben.
+
+    Rahmen wie im Helfer-Fenster (fs25_dialogBg + fs25_dialogContentContainer),
+    Liste und Scrollbalken im gemeinsamen Rahmen wie in der Betriebsuebersicht,
+    Texteingabe mit den Spielprofilen fs25_textInput/fs25_textInputBg
+    (sdk/xmlDoku/guiProfiles.xml).
+-->
+<GUI name="FillTypeSearchDialogUI" onOpen="onOpen" onClose="onClose">
+    <GuiElement profile="newLayer" />
+    <Bitmap profile="dialogFullscreenBg" id="dialogBg" />
+
+    <GuiElement profile="fs25_dialogBg" id="dialogElement" size="820px 720px">
+        <ThreePartBitmap profile="fs25_dialogBgMiddle" />
+        <ThreePartBitmap profile="fs25_dialogBgTop" />
+        <ThreePartBitmap profile="fs25_dialogBgBottom" />
+
+        <GuiElement profile="fs25_dialogContentContainer">
+            <Text profile="dialogTitle" id="dialogTitleElement" position="0px -25px" text="" />
+
+            <TextInput profile="ftsSearchInput" id="ftsSearchInput" position="30px -80px"
+                       onTextChanged="onSearchChanged" onEnterPressed="onSearchEnter" onEscPressed="onSearchEsc">
+                <ThreePartBitmap profile="fs25_textInputBg" />
+                <ThreePartBitmap profile="fs25_textInputIconBox">
+                    <Bitmap profile="fs25_textInputIcon" />
+                </ThreePartBitmap>
+            </TextInput>
+
+            <Text profile="ftsHint" id="ftsHintElement" position="30px -124px" size="720px 24px" text="" />
+
+            <GuiElement profile="ftsListFrame" position="30px -154px" size="720px 450px">
+                <SmoothList profile="ftsList" id="ftsList" position="0px 0px" size="720px 450px"
+                            onClick="onListClick" onDoubleClick="onListDoubleClick">
+                    <ListItem profile="ftsRow" name="rowTemplate">
+                        <Text profile="ftsColName" name="colName" />
+                        <Text profile="ftsColAmount" name="colAmount" />
+                    </ListItem>
+                </SmoothList>
+
+                <ThreePartBitmap profile="fs25_listSliderBox" id="ftsSliderBox">
+                    <Slider profile="fs25_listSlider" dataElementId="ftsList" id="ftsSlider" />
+                </ThreePartBitmap>
+            </GuiElement>
+        </GuiElement>
+
+        <BoxLayout profile="fs25_dialogButtonBox" size="720px 60px">
+            <Button profile="buttonOK" text="$l10n_FTS_btnLoad" onClick="onClickOk" id="okButton" />
+            <Button profile="buttonBack" onClick="onClickBack" id="closeButton" />
+        </BoxLayout>
+    </GuiElement>
+
+    <GUIProfiles>
+        <!-- Suchfeld: linksbuendig, sonst wie das Eingabefeld des Spiels.
+             maxInputTextWidth muss kleiner als die Breite bleiben, sonst
+             meckert TextInputElement:finalize. -->
+        <Profile name="ftsSearchInput" extends="fs25_textInput" with="anchorTopLeft pivotTopLeft">
+            <size value="720px 34px" />
+            <textAlignment value="left" />
+            <textOffset value="12px 0" />
+            <textSize value="18px" />
+            <maxInputTextWidth value="660px" />
+        </Profile>
+
+        <Profile name="ftsHint" extends="fs25_textDefault" with="anchorTopLeft">
+            <textSize value="16px" />
+            <textColor value="$preset_fs25_colorGrey" />
+        </Profile>
+
+        <Profile name="ftsListFrame" extends="emptyPanel" with="anchorTopLeft pivotTopLeft" />
+
+        <Profile name="ftsList" extends="emptyPanel" with="anchorTopLeft pivotTopLeft">
+            <itemizedScrollDelta value="1" />
+            <listItemSpacing value="3px" />
+            <!-- false: bei true meldet die Liste einen Einzelklick nur als
+                 Auswahl und ruft onClick nicht auf -->
+            <selectOnClick value="false" />
+            <showHighlights value="true" />
+        </Profile>
+
+        <Profile name="ftsRow" extends="baseReference" with="anchorTopStretchingX alternating">
+            <height value="38px" />
+            <imageColor value="$preset_colorTransparent" />
+            <alternateBackgroundColor value="$preset_fs25_colorGreyDark_50" />
+            <imageSelectedColor value="$preset_fs25_colorGrey_20" />
+        </Profile>
+
+        <Profile name="ftsColName" extends="fs25_textDefault" with="anchorMiddleLeft">
+            <position value="15px 0px" /><width value="480px" /><textSize value="18px" />
+        </Profile>
+
+        <Profile name="ftsColAmount" extends="fs25_textDefault" with="anchorMiddleLeft">
+            <position value="510px 0px" /><width value="195px" /><textSize value="18px" />
+            <textAlignment value="right" />
+        </Profile>
+    </GUIProfiles>
+</GUI>
