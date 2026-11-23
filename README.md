@@ -30,6 +30,11 @@ Auf einem Dedicated Server gehoert sie in dessen Mods-Ordner.
 Version 1.3.0.0, gebaut gegen descVersion 116 - damit wird Patch 1.25.1
 oder neuer vorausgesetzt.
 
+## Discord
+
+Fragen, Fehler und Ideen zur Mod am besten auf unserem Discord-Server
+"Furchenpfuscher": https://discord.gg/vsAhgaf43w
+
 ## Lizenz
 
 Alle Rechte vorbehalten, Einzelheiten in LICENSE.txt. Der Quelltext liegt
