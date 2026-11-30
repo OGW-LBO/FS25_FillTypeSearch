@@ -25,6 +25,16 @@ Mods-Ordner legen:
 
 Auf einem Dedicated Server gehoert sie in dessen Mods-Ordner.
 
+## Beim Update
+
+Die neue ZIP einfach ueber die alte legen, der Dateiname bleibt gleich.
+Ein neuer Spielstand ist nicht noetig, die Mod schreibt nichts hinein. Die
+Einstellung in modSettings\FS25_FillTypeSearch\config.xml bleibt stehen,
+und Tasten belegt die Mod keine. Im Mehrspieler gehoert die neue Fassung
+auf den Server; wer sie zusaetzlich im eigenen Mods-Ordner liegen hat,
+tauscht sie dort mit aus, sonst passen Server und Spieler nicht zusammen.
+Zu beachten ist nur die Spielversion, siehe unten.
+
 ## Stand
 
 Version 1.3.0.0, gebaut gegen descVersion 116 - damit wird Patch 1.25.1
