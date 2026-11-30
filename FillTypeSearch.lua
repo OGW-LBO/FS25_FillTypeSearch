@@ -30,6 +30,7 @@
 FuelltypSuche = {}
 
 FuelltypSuche.MIN_ANZAHL = 5           -- ab so vielen Fruchtarten kommt das Suchfenster
+FuelltypSuche.MENGE_FRAGEN = true      -- nach der Wahl nach der Menge in Litern fragen
 FuelltypSuche.DIALOG_NAME = "FillTypeSearchDialog"
 FuelltypSuche.DIALOG_XML = "gui/FillTypeSearchDialog.xml"
 
@@ -138,6 +139,7 @@ function FuelltypSuche.leseConfig()
             xmlFile = XMLFile.create("ftsConfig", pfad, "fillTypeSearch")
             if xmlFile ~= nil then
                 xmlFile:setInt("fillTypeSearch.search#minFillTypes", FuelltypSuche.MIN_ANZAHL)
+                xmlFile:setBool("fillTypeSearch.unloadAmount#enabled", FuelltypSuche.MENGE_FRAGEN)
                 xmlFile:save()
             end
         end
@@ -146,13 +148,19 @@ function FuelltypSuche.leseConfig()
         if anzahl ~= nil and anzahl >= 1 then
             FuelltypSuche.MIN_ANZAHL = anzahl
         end
+
+        local fragen = xmlFile:getBool("fillTypeSearch.unloadAmount#enabled", FuelltypSuche.MENGE_FRAGEN)
+        if fragen ~= nil then
+            FuelltypSuche.MENGE_FRAGEN = fragen
+        end
     end
 
     if xmlFile ~= nil then
         xmlFile:delete()
     end
 
-    Logging.info("[FuelltypSuche] Suchfenster ab %d Fruchtarten", FuelltypSuche.MIN_ANZAHL)
+    Logging.info("[FuelltypSuche] Suchfenster ab %d Fruchtarten, Mengenabfrage %s",
+        FuelltypSuche.MIN_ANZAHL, FuelltypSuche.MENGE_FRAGEN and "an" or "aus")
 end
 
 -- Suche ------------------------------------------------------------------
@@ -618,6 +626,11 @@ end
 -- Beim Laden eines Spielstands faengt alles von vorne an: ein anderer Hof
 -- hat andere Fruchtarten, und das Abo von vorhin gilt nicht mehr.
 function FuelltypSuche:loadMap(name)
+    -- Die Einstellungen stehen hier schon fest, nicht erst beim ersten
+    -- Fenster: die Mengenabfrage braucht ihren Schalter frueher.
+    FuelltypSuche.configGelesen = false
+    FuelltypSuche.leseConfig()
+
     bekannteNamen = nil
     FuelltypSuche.preisQuelle = nil
     FuelltypSuche.offeneAktion = nil

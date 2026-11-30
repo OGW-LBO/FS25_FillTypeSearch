@@ -23,7 +23,7 @@
 
             <TextInput profile="ftsSearchInput" id="ftsSearchInput" position="30px -80px"
                        onTextChanged="onSearchChanged" onEnterPressed="onSearchEnter" onEscPressed="onSearchEsc">
-                <ThreePartBitmap profile="fs25_textInputBg" />
+                <ThreePartBitmap profile="fs25_textInputBg" size="100% 100%" />
                 <ThreePartBitmap profile="fs25_textInputIconBox">
                     <Bitmap profile="fs25_textInputIcon" />
                 </ThreePartBitmap>
@@ -66,7 +66,7 @@
 
         <Profile name="ftsHint" extends="fs25_textDefault" with="anchorTopLeft">
             <textSize value="16px" />
-            <textColor value="$preset_fs25_colorGrey" />
+            <textColor value="$preset_fs25_colorMainLight" />
         </Profile>
 
         <Profile name="ftsListFrame" extends="emptyPanel" with="anchorTopLeft pivotTopLeft" />

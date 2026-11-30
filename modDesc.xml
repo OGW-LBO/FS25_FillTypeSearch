@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <modDesc descVersion="116" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
     <author>OGW</author>
-    <version>1.3.0.0</version>
+    <version>1.4.0.0</version>
 
     <title>
         <en>Fill Type Search</en>
@@ -18,6 +18,8 @@ Umlauts are taken care of: write them out or leave the dots off, a crop like "D�
 
 Not every station asks the same way. Pallet shops on a map, buying points from other mods, whatever is built in somewhere - they bring their own window with their own row. The mod recognises such a row by its names, so it does not matter which map or which mod put it there: the search field lays itself over that window, and after picking you set amount and the rest in it as usual.
 
+Once you have picked the fill type, the station asks how many litres you want. Enter a number and the silo stops at that amount; leave the field empty and it loads everything, as always. The largest sensible amount is written above the field - whatever is smaller, the stock in the silo or the free space in your trailer. The last amount you typed is already in the field. Hired workers are never limited, and if you do not want to be asked at all, the same config.xml turns the question off.
+
 By default the window appears from five fill types upwards; below that the game's own selection is enough. That threshold sits in modSettings/FS25_FillTypeSearch/config.xml.
 
 Works at every station that asks for a fill type, including those from map and production mods, and in multiplayer on dedicated servers - the search runs on your own screen only.
@@ -25,6 +27,12 @@ Works at every station that asks for a fill type, including those from map and p
 Script mod, so PC and Mac only.
 
 Changelog
+
+1.4.0.0
+- The amount prompt from Silo Unload Amount is part of this mod now; that separate mod is gone.
+
+1.3.1.0
+- The search field now shows its frame again, and the line below it is easier to read.
 
 1.3.0.0
 - The search now recognises a selection row by the names in it, so it also works at windows that maps and other mods bring along.
@@ -45,6 +53,8 @@ Umlaute sind egal: Man kann sie ausschreiben oder einfach die Punkte weglassen, 
 
 Nicht jede Station fragt auf dieselbe Weise. Palettenshops auf der Karte, Kaufstationen aus anderen Mods, was irgendwo verbaut ist - sie alle bringen ihr eigenes Fenster mit eigener Reihe mit. Die Mod erkennt so eine Reihe an den Namen darin, und zwar unabhängig davon, welche Karte oder welcher Mod sie hingestellt hat: Das Suchfeld legt sich über dieses Fenster, und nach der Wahl stellt man darin wie gewohnt Anzahl und alles Weitere ein.
 
+Ist der Fülltyp gewählt, fragt die Station nach der Menge in Litern. Eine Zahl eingetippt, und das Silo hört bei dieser Menge auf; ein leeres Feld lädt wie immer alles. Über dem Feld steht, was höchstens geht - je nachdem, was kleiner ist, der Vorrat im Silo oder der freie Platz im Hänger. Die zuletzt eingegebene Menge steht schon im Feld. Helfer werden nie begrenzt, und wer gar nicht gefragt werden will, schaltet die Abfrage in derselben config.xml ab.
+
 Das Fenster erscheint standardmäßig ab fünf Fülltypen, darunter reicht die Auswahl des Spiels. Diese Grenze steht in modSettings/FS25_FillTypeSearch/config.xml.
 
 Das gilt an jeder Station, die nach einem Fülltyp fragt, auch an denen aus Karten- und Produktions-Mods, und im Mehrspieler auf Dedicated Servern - gesucht wird nur am eigenen Bildschirm.
@@ -52,6 +62,12 @@ Das gilt an jeder Station, die nach einem Fülltyp fragt, auch an denen aus Kart
 Skript-Mod, läuft daher nur auf PC und Mac.
 
 Changelog
+
+1.4.0.0
+- Die Mengenabfrage der Silo-Abgabemenge steckt jetzt hier mit drin; die eigene Mod dafür entfällt.
+
+1.3.1.0
+- Das Suchfeld zeigt wieder seinen Rahmen, und die Zeile darunter liest sich besser.
 
 1.3.0.0
 - Die Suche erkennt eine Auswahlreihe an den Namen darin und greift damit auch an Fenstern, die Karten und andere Mods mitbringen.
@@ -72,6 +88,8 @@ Les accents et les trémas importent peu : on peut les écrire ou les omettre, u
 
 Toutes les stations ne demandent pas de la même manière. Les magasins de palettes d'une carte, les points d'achat d'autres mods, tout ce qui est intégré quelque part apporte sa propre fenêtre avec sa propre rangée. Le mod reconnaît une telle rangée aux noms qu'elle contient, quelle que soit la carte ou le mod qui l'a posée : le champ de recherche se pose sur cette fenêtre, et après le choix on y règle la quantité et le reste comme d'habitude.
 
+Une fois le contenu choisi, la station demande la quantité en litres. Saisissez un nombre et le silo s'arrête à cette quantité ; un champ vide charge tout, comme toujours. Au-dessus du champ figure le maximum possible - selon le cas, le stock du silo ou la place libre dans la remorque. La dernière quantité saisie est déjà inscrite. Les ouvriers ne sont jamais limités, et si vous ne voulez pas être interrogé, la même config.xml désactive la question.
+
 La fenêtre apparaît par défaut à partir de cinq types de contenu, en dessous la sélection du jeu suffit. Cette limite se trouve dans modSettings/FS25_FillTypeSearch/config.xml.
 
 Cela vaut pour chaque station qui demande un type de contenu, y compris celles des mods de carte et de production, et en multijoueur sur serveur dédié - la recherche se fait uniquement sur votre écran.
@@ -79,6 +97,12 @@ Cela vaut pour chaque station qui demande un type de contenu, y compris celles d
 Mod de script, donc PC et Mac uniquement.
 
 Changelog
+
+1.4.0.0
+- La saisie de quantité de Silo Unload Amount fait désormais partie de ce mod ; le mod séparé disparaît.
+
+1.3.1.0
+- Le champ de recherche affiche de nouveau son cadre, et la ligne en dessous se lit mieux.
 
 1.3.0.0
 - La recherche reconnaît une rangée de sélection aux noms qu'elle contient et fonctionne donc aussi dans les fenêtres apportées par les cartes et d'autres mods.
@@ -99,6 +123,7 @@ Changelog
     <extraSourceFiles>
         <sourceFile filename="FillTypeSearchDialog.lua"/>
         <sourceFile filename="FillTypeSearch.lua"/>
+        <sourceFile filename="SiloUnloadAmount.lua"/>
     </extraSourceFiles>
 
     <l10n>
@@ -162,6 +187,51 @@ Changelog
             <de>In der Datei modSettings/FS25_FillTypeSearch/config.xml steht die Anzahl der Fülltypen, ab der das Suchfenster erscheint, standardmäßig fünf. Darunter öffnet die Auswahl des Spiels.</de>
             <fr>Le fichier modSettings/FS25_FillTypeSearch/config.xml contient le nombre de contenus à partir duquel la fenêtre de recherche apparaît, cinq par défaut. En dessous, la sélection du jeu s'ouvre.</fr>
         </text>
+        <text name="SA_eingabeText">
+            <en>%s: amount in litres (at most %s, empty = all)</en>
+            <de>%s: Menge in Litern (höchstens %s, leer = alles)</de>
+            <fr>%s : quantité en litres (au maximum %s, vide = tout)</fr>
+        </text>
+        <text name="SA_ungueltig">
+            <en>Invalid amount, please enter a number of litres.</en>
+            <de>Ungültige Menge, bitte eine Zahl in Litern eingeben.</de>
+            <fr>Quantité invalide, veuillez saisir un nombre de litres.</fr>
+        </text>
+        <text name="SA_keineEingabe">
+            <en>Amount input not available, everything is loaded.</en>
+            <de>Mengen-Eingabe nicht verfügbar, es wird alles geladen.</de>
+            <fr>Saisie de la quantité indisponible, tout est chargé.</fr>
+        </text>
+        <text name="SA_help_pageTitle">
+            <en>Filling with a set amount</en>
+            <de>Befüllen mit fester Menge</de>
+            <fr>Remplissage avec une quantité fixe</fr>
+        </text>
+        <text name="SA_help_intro">
+            <en>Every loading station that lets you choose a fill type asks for an amount in litres after you press "Start". The silo stops as soon as that amount has been loaded.</en>
+            <de>Jede Ladestation, bei der eine Fruchtart gewählt wird, fragt nach dem Druck auf "Start" nach einer Menge in Litern. Das Silo stoppt, sobald diese Menge geladen ist.</de>
+            <fr>Chaque station de chargement avec choix du contenu demande une quantité en litres après l'appui sur "Démarrer". Le silo s'arrête dès que cette quantité est chargée.</fr>
+        </text>
+        <text name="SA_help_usageTitle">
+            <en>Entering the amount</en>
+            <de>Menge eingeben</de>
+            <fr>Saisir la quantité</fr>
+        </text>
+        <text name="SA_help_usage">
+            <en>Enter the number of litres and confirm. An empty field loads everything. The field already shows the amount you entered last time. Cancelling loads nothing.</en>
+            <de>Die Zahl der Liter eingeben und bestätigen. Ein leeres Feld lädt alles. Im Feld steht bereits die zuletzt eingegebene Menge. Abbrechen lädt nichts.</de>
+            <fr>Saisissez le nombre de litres et confirmez. Un champ vide charge tout. Le champ affiche déjà la dernière quantité saisie. Annuler ne charge rien.</fr>
+        </text>
+        <text name="SA_help_limitsTitle">
+            <en>Limits</en>
+            <de>Grenzen</de>
+            <fr>Limites</fr>
+        </text>
+        <text name="SA_help_limits">
+            <en>The dialog shows the largest possible amount: whichever is smaller, the stock in the silo or the free capacity of the vehicle. A larger entry simply loads that remaining amount. AI workers are never limited.</en>
+            <de>Der Dialog nennt die größtmögliche Menge: je nachdem, was kleiner ist, der Vorrat im Silo oder der freie Platz im Fahrzeug. Eine größere Eingabe lädt einfach diese Restmenge. KI-Helfer werden nie begrenzt.</de>
+            <fr>La boîte de dialogue indique la quantité maximale possible : selon le cas, le stock du silo ou la capacité libre du véhicule. Une saisie plus grande charge simplement ce reste. Les ouvriers IA ne sont jamais limités.</fr>
+        </text>
     </l10n>
 
     <helpLines>
@@ -177,6 +247,19 @@ Changelog
                 <paragraph>
                     <title text="$l10n_FTS_help_settingsTitle"/>
                     <text text="$l10n_FTS_help_settings"/>
+                </paragraph>
+            </page>
+            <page id="siloAbgabemengeHelp" title="$l10n_SA_help_pageTitle" iconSliceId="firstSteps_startingEquipment">
+                <paragraph>
+                    <text text="$l10n_SA_help_intro"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_SA_help_usageTitle"/>
+                    <text text="$l10n_SA_help_usage"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_SA_help_limitsTitle"/>
+                    <text text="$l10n_SA_help_limits"/>
                 </paragraph>
             </page>
         </category>

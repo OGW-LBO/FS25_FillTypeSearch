@@ -25,6 +25,7 @@ DATEIEN = [
     "modDesc.xml",
     "FillTypeSearch.lua",
     "FillTypeSearchDialog.lua",
+    "SiloUnloadAmount.lua",
     "gui/FillTypeSearchDialog.xml",
     ICON,
 ]
